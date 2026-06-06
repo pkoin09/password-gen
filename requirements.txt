@@ -3,4 +3,4 @@ PyQRCode==1.2.1
 pypng==0.20220715.0
 reportlab==4.0.4
 getpass4==0.0.14.1
-pytest==6.2.5
+pytest==9.0.3
